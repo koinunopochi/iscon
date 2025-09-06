@@ -1,0 +1,7 @@
+# build artifacts
+bin/
+.gocache/
+
+# OS files
+.DS_Store
+
